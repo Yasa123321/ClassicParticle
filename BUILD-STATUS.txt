@@ -1,0 +1,19 @@
+Project: Classic Particle v3.0.2
+Target: Geometry Dash 2.2091 / Geode 6.2.0 / Android ARM64-v8a
+
+Source checks performed:
+- C++ source and headers reviewed and updated for null checks.
+- Dead/unimplemented setting removed.
+- Default 2.1 scaling enabled.
+- CCParticleSystem::loadScaledDefaults forwards to the game for non-player
+  particle systems; player systems are explicitly marked before custom scaling.
+- GitHub Actions Android64 workflow targets Geode SDK v6.2.0.
+- mod.json validated as JSON.
+
+Build status: NOT COMPILED in this environment. No GEODE_SDK, Android NDK,
+Android sysroot, or aarch64-linux-android compiler is installed. Outbound DNS
+is unavailable in the local build container, so the SDK/toolchain could not be
+fetched here. Do not install this source ZIP as a .geode file.
+
+Four authentic GD 2.1 particle preset plist files and matching textures remain
+unverified and are not included. Runtime behavior has not been tested in-game.

@@ -1,0 +1,32 @@
+{
+  "geode": "v6.2.0",
+  "gd": {
+    "android": "2.2091"
+  },
+  "id": "silverstar.legacy-particles",
+  "name": "Classic Particle",
+  "version": "v3.0.2",
+  "developer": "silver984",
+  "description": "Restores legacy player-particle positioning, gravity, and vehicle scaling for Geometry Dash 2.2091.",
+  "links": {
+    "source": "https://github.com/silver984/TrueLegacyParticles"
+  },
+  "tags": [
+    "offline",
+    "customization",
+    "gameplay"
+  ],
+  "settings": {
+    "toggle": {
+      "name": "Enabled",
+      "type": "bool",
+      "default": true
+    },
+    "2.1-scaling": {
+      "name": "2.1 Scaling",
+      "type": "bool",
+      "enable-if": "toggle",
+      "default": true
+    }
+  }
+}
